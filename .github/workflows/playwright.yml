@@ -25,7 +25,7 @@ jobs:
           playwright install --with-deps chromium
 
       - name: Run Playwright tests
-        run: pytest --screenshot=only-on-failure
+        run: python -m pytest --screenshot=only-on-failure
 
       - name: Upload test results (screenshots)
         if: failure()
